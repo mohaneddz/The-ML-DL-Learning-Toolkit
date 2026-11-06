@@ -1,3 +1,5 @@
+![ML and DL Learning Toolkit cover](screenshots/cover.avif)
+
 # 🌐 Machine Learning & Deep Learning Toolkit
 
 This repository contains various templates and examples for machine learning and deep learning projects. It is organized into several directories, each focusing on different aspects and techniques of ML & DL. Most of these resources were necessary while tackling the **Machine Learning & Deep Learning A-Z course** and were required for proper understanding and implementation.
