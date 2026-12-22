@@ -4,6 +4,8 @@
 
 This repository contains various templates and examples for machine learning and deep learning projects. It is organized into several directories, each focusing on different aspects and techniques of ML & DL. Most of these resources were necessary while tackling the **Machine Learning & Deep Learning A-Z course** and were required for proper understanding and implementation.
 
+![Three routes through the toolkit](screenshots/map.png)
+
 ## 📁 Project Structure
 
 ```
